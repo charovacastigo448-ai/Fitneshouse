@@ -1,0 +1,6 @@
+Cole estas linhas logo abaixo de <head> no index.html:
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0A110E">
+<link rel="icon" href="icon-192.png">
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script>
